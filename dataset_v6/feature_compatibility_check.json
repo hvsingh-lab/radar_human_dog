@@ -1,0 +1,9 @@
+{
+  "purpose": "formula compatibility only; historical recordings are read-only fixtures, not V6 observations",
+  "windows_checked": 97,
+  "v2_original_feature_count": 60,
+  "v4_temporal_feature_count": 45,
+  "max_abs_difference_original_vs_v2": 0.0,
+  "max_abs_difference_temporal_vs_v4_and_v6": 0.0,
+  "pass": true
+}

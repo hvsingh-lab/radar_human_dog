@@ -1,0 +1,6 @@
+{
+  "status": "blocked",
+  "reason": "Only 0 accepted session(s) are available; at least 3 independent sessions are required (5 or more recommended).",
+  "detail": "",
+  "new_session_metrics": null
+}
