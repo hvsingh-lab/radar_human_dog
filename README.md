@@ -76,3 +76,17 @@ This is only a chronological within-recording holdout. Human and dog recordings 
 ## Audit artifacts
 
 `dataset_manifest.json` lists recording labels, relative names, frame counts, and audit findings without duplicating raw data. `model_metadata.json` describes the preserved model and evaluation. `results/leakage_audit.md` documents diagnostics and limitations. See `dataset_audit.json` for detailed per-recording audit values.
+
+## Dataset V2 experiment
+
+`dataset_v2/` is a separate, reproducible dataset preparation and evaluation workspace built from byte-for-byte copies of the same 11 local JSON recordings. It does not change Baseline V1 or its model. See [dataset_v2/dataset_report.md](dataset_v2/dataset_report.md), [dataset_v2/feature_extraction_report.md](dataset_v2/feature_extraction_report.md), and [dataset_v2/model_evaluation_report.md](dataset_v2/model_evaluation_report.md) for the audit, feature definitions, and limitations.
+
+Run the scripts in order from the project root with the existing environment:
+
+```bash
+.venv/bin/python dataset_v2/scripts/prepare_dataset.py
+.venv/bin/python dataset_v2/scripts/extract_features.py
+.venv/bin/python dataset_v2/scripts/evaluate_models.py
+```
+
+The new pipeline writes frame-level `metadata.csv`, recording-level `recordings.csv`, `rejected_frames.csv`, `rejected_recordings.csv`, 60-feature window rows in `features.csv`, and cross-validation metrics in `model_evaluation.json`, all under `dataset_v2/`. Model evaluation holds out complete recordings, but the class-specific sessions remain confounded, so its scores are not proof of generalization.

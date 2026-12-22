@@ -1,0 +1,9 @@
+# V4 session confounding and interpretation
+
+V4 has 11 recordings, not 11 independent class-balanced sessions: four Human recordings are from one session and seven Dog recordings from another. Session and label are perfectly confounded at the session level. The 11 folds hold out recordings, but other recordings from the same class/session remain in training in every fold. No result here can establish performance in a new session containing both classes.
+
+The temporal features may encode the movement of the target, but they can also encode point-cloud detection behavior, scene, sensor placement, distance, or session-specific conditions. Per-fold Extra Trees importance gives high rank to centroid Y variability and Y displacement summaries in addition to point count and existing Y/range summaries. This is consistent with temporal information distinguishing the observed groups, but does not identify why. Detected-point centroid movement is not a tracker-confirmed object path.
+
+Temporal-only features produce 0.9691 Extra Trees and 0.9794 SVM accuracy. Combined full features produce 0.9897 for both models, and fold-selected combined Top 30 reaches 1.0000 for both. These are recording-held-out scores from two class-specific sessions. The uplift cannot be called improved generalization. The perfect Top 30 result could reflect session separability, feature selection variability, or features related to class; this dataset cannot distinguish those causes.
+
+The full-combined models’ only error is in `human_replay_65`, while temporal-only full models make errors in Human recordings. The small number of held-out windows per recording (6–10) makes per-recording rates coarse. Further evaluation requires multiple independent sessions containing both Human and Dog recordings and a session-held-out test.

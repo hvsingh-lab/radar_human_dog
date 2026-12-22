@@ -1,0 +1,9 @@
+# Feature extraction report
+
+The reusable implementation is `scripts/extract_features.py`. It reads only copied V2 JSON recordings and emits `features.csv`. The pipeline produced 97 non-overlapping windows of 10 frames each: 40 Human and 57 Dog. Incomplete trailing frames and windows with empty clouds or frame/timestamp discontinuities are omitted. Source recordings and frames remain untouched; the exact empty-frame exclusions are in `rejected_frames.csv` and aggregate discontinuity counts in `recordings.csv`.
+
+Each window has 60 features derived only from point-cloud columns 1–3, treated as XYZ by the existing project pipeline. For each frame, the extractor calculates point count and, independently for X/Y/Z, median, 10th percentile, 90th percentile, 10–90 percentile extent, and median absolute deviation. It also calculates median, 10th percentile, 90th percentile, and 10–90 extent of Euclidean norm `sqrt(x²+y²+z²)`. For each of these 20 frame-level measurements, the window feature is: median across frames; 90th-minus-10th percentile across frames; and median absolute difference between adjacent frames. Units remain the source point-cloud units; no coordinate transform or scaling is applied.
+
+The other four values in each seven-value point tuple, tracker fields, timestamps, frame numbers, filenames, and recording IDs are not model features. The four additional tuple values remain available unchanged in copied source JSON, and their semantics are not asserted. Tracking fields differ between files, so no track-derived feature is included. The 97 rows each carry the recording ID and source filename for grouping/audit; these identity fields are excluded from the model input.
+
+**Feature count: 60.** This is a compact, reproducible summary rather than a claim that all potentially useful radar information is captured.

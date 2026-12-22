@@ -1,0 +1,67 @@
+{
+  "evaluation": "leave-one-recording-out cross-validation (fold groups are whole recordings)",
+  "recordings": 11,
+  "windows": 97,
+  "features": 60,
+  "classes": [
+    "Human",
+    "Dog"
+  ],
+  "session_limitation": "All Human recordings and Dog recordings originate from different sessions. Class is confounded with session, so these scores do not establish cross-session or class generalization.",
+  "metrics": {
+    "ExtraTrees": {
+      "accuracy": 0.9896907216494846,
+      "per_class": {
+        "Human": {
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1": 0.9876543209876543,
+          "support": 40
+        },
+        "Dog": {
+          "precision": 1.0,
+          "recall": 0.9824561403508771,
+          "f1": 0.9911504424778761,
+          "support": 57
+        }
+      },
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          40,
+          0
+        ],
+        [
+          1,
+          56
+        ]
+      ]
+    },
+    "SVM": {
+      "accuracy": 1.0,
+      "per_class": {
+        "Human": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 40
+        },
+        "Dog": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 57
+        }
+      },
+      "confusion_matrix_actual_rows_predicted_columns": [
+        [
+          40,
+          0
+        ],
+        [
+          0,
+          57
+        ]
+      ]
+    }
+  }
+}

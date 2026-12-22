@@ -1,0 +1,12 @@
+recording_id,frame_index,frame_num,timestamp,reason
+dog_replay_5,43,446,1797602743441.7327,empty_point_cloud
+dog_replay_5,98,502,1797602746520.0535,empty_point_cloud
+dog_replay_6,1,505,1797602746734.6887,empty_point_cloud
+dog_replay_6,2,506,1797602746765.7144,empty_point_cloud
+dog_replay_6,14,518,1797602747400.2385,empty_point_cloud
+dog_replay_6,24,528,1797602747951.1118,empty_point_cloud
+dog_replay_7,7,612,1797602752571.645,empty_point_cloud
+dog_replay_7,25,630,1797602753560.6694,empty_point_cloud
+dog_replay_7,26,631,1797602753615.2446,empty_point_cloud
+dog_replay_7,62,667,1797602755595.724,empty_point_cloud
+dog_replay_7,63,668,1797602755651.0957,empty_point_cloud
