@@ -1,0 +1,22 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Raw radar recordings are local data and must not be committed
+/human/*.json
+/dog/**/*.json
+
+# Temporary/cache artifacts
+*.tmp
+*.log

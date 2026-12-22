@@ -1,0 +1,42 @@
+{
+  "artifact": "human_dog_model.joblib",
+  "selected_model": "ExtraTrees",
+  "estimator": "ExtraTreesClassifier(class_weight='balanced', n_estimators=300, random_state=42)",
+  "classes": [
+    "dog",
+    "human"
+  ],
+  "feature_representation": "Window median, p90-p10 spread, and median absolute consecutive-frame change over 20 per-frame XYZ/count/range summaries",
+  "window_frames": 10,
+  "timestamp_gap_limit_ms": 100.0,
+  "random_seed": 42,
+  "training_split": {
+    "train_windows": 61,
+    "test_windows": 33,
+    "method": "within each recording first 60% training, middle 10% gap, final 30% test",
+    "non_overlapping_windows": true,
+    "recording_ids_used_as_features": false
+  },
+  "baseline_evaluation": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        12,
+        0
+      ],
+      [
+        0,
+        21
+      ]
+    ]
+  },
+  "validation_limitations": [
+    "chronological within-recording holdout only",
+    "human and dog recordings appear to come from different sessions",
+    "class and session are confounded",
+    "does not establish unseen-session generalization"
+  ],
+  "source": "existing saved model; not retrained during release preparation"
+}

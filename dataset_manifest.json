@@ -1,0 +1,291 @@
+{
+  "dataset": "TI xWR6843 Human vs Dog",
+  "recording_count": 11,
+  "class_balance": {
+    "human": {
+      "recordings": 4,
+      "frames": 400,
+      "windows": 40
+    },
+    "dog": {
+      "recordings": 7,
+      "frames": 700,
+      "windows": 65
+    }
+  },
+  "configuration_consistency": {
+    "unique_configurations": 1,
+    "consistent": true
+  },
+  "recordings": [
+    {
+      "name": "replay_64.json",
+      "relative_path": "human/replay_64.json",
+      "label": "human",
+      "frame_count": 100,
+      "empty_frames": 0,
+      "point_count_distribution": {
+        "min": 16,
+        "max": 149,
+        "mean": 93.1,
+        "median": 93.5,
+        "p10": 54.300000000000004,
+        "p90": 129.10000000000002
+      },
+      "frame_discontinuities_after_index_1based": [],
+      "timestamp_interval_ms": {
+        "min": 22.565673828125,
+        "median": 54.17529296875,
+        "max": 65.871826171875
+      },
+      "invalid_points": 0,
+      "valid_windows": 10
+    },
+    {
+      "name": "replay_65.json",
+      "relative_path": "human/replay_65.json",
+      "label": "human",
+      "frame_count": 100,
+      "empty_frames": 0,
+      "point_count_distribution": {
+        "min": 6,
+        "max": 149,
+        "mean": 63.72,
+        "median": 64.0,
+        "p10": 12.0,
+        "p90": 117.20000000000002
+      },
+      "frame_discontinuities_after_index_1based": [],
+      "timestamp_interval_ms": {
+        "min": 14.615478515625,
+        "median": 54.40771484375,
+        "max": 64.087646484375
+      },
+      "invalid_points": 0,
+      "valid_windows": 10
+    },
+    {
+      "name": "replay_66.json",
+      "relative_path": "human/replay_66.json",
+      "label": "human",
+      "frame_count": 100,
+      "empty_frames": 0,
+      "point_count_distribution": {
+        "min": 22,
+        "max": 149,
+        "mean": 82.84,
+        "median": 86.0,
+        "p10": 33.9,
+        "p90": 127.20000000000002
+      },
+      "frame_discontinuities_after_index_1based": [],
+      "timestamp_interval_ms": {
+        "min": 17.0380859375,
+        "median": 54.3740234375,
+        "max": 67.58447265625
+      },
+      "invalid_points": 0,
+      "valid_windows": 10
+    },
+    {
+      "name": "replay_67.json",
+      "relative_path": "human/replay_67.json",
+      "label": "human",
+      "frame_count": 100,
+      "empty_frames": 0,
+      "point_count_distribution": {
+        "min": 5,
+        "max": 149,
+        "mean": 95.17,
+        "median": 94.5,
+        "p10": 42.8,
+        "p90": 149.0
+      },
+      "frame_discontinuities_after_index_1based": [],
+      "timestamp_interval_ms": {
+        "min": 26.671142578125,
+        "median": 53.958251953125,
+        "max": 67.6640625
+      },
+      "invalid_points": 0,
+      "valid_windows": 10
+    },
+    {
+      "name": "replay_1.json",
+      "relative_path": "dog/mud dog/replay_1.json",
+      "label": "dog",
+      "frame_count": 100,
+      "empty_frames": 0,
+      "point_count_distribution": {
+        "min": 2,
+        "max": 119,
+        "mean": 28.89,
+        "median": 21.5,
+        "p10": 6.0,
+        "p90": 69.40000000000003
+      },
+      "frame_discontinuities_after_index_1based": [],
+      "timestamp_interval_ms": {
+        "min": 23.82080078125,
+        "median": 31.336181640625,
+        "max": 629.01806640625
+      },
+      "invalid_points": 0,
+      "valid_windows": 9
+    },
+    {
+      "name": "replay_2.json",
+      "relative_path": "dog/mud dog/replay_2.json",
+      "label": "dog",
+      "frame_count": 100,
+      "empty_frames": 0,
+      "point_count_distribution": {
+        "min": 4,
+        "max": 149,
+        "mean": 50.21,
+        "median": 37.0,
+        "p10": 8.9,
+        "p90": 116.10000000000001
+      },
+      "frame_discontinuities_after_index_1based": [
+        41,
+        60
+      ],
+      "timestamp_interval_ms": {
+        "min": 19.08251953125,
+        "median": 54.634033203125,
+        "max": 103.063720703125
+      },
+      "invalid_points": 0,
+      "valid_windows": 8
+    },
+    {
+      "name": "replay_3.json",
+      "relative_path": "dog/mud dog/replay_3.json",
+      "label": "dog",
+      "frame_count": 100,
+      "empty_frames": 0,
+      "point_count_distribution": {
+        "min": 3,
+        "max": 95,
+        "mean": 29.69,
+        "median": 23.0,
+        "p10": 6.0,
+        "p90": 68.30000000000003
+      },
+      "frame_discontinuities_after_index_1based": [],
+      "timestamp_interval_ms": {
+        "min": 27.018798828125,
+        "median": 54.8232421875,
+        "max": 62.26171875
+      },
+      "invalid_points": 0,
+      "valid_windows": 10
+    },
+    {
+      "name": "replay_4.json",
+      "relative_path": "dog/mud dog/replay_4.json",
+      "label": "dog",
+      "frame_count": 100,
+      "empty_frames": 0,
+      "point_count_distribution": {
+        "min": 2,
+        "max": 47,
+        "mean": 13.0,
+        "median": 9.0,
+        "p10": 4.9,
+        "p90": 26.300000000000026
+      },
+      "frame_discontinuities_after_index_1based": [],
+      "timestamp_interval_ms": {
+        "min": 30.627197265625,
+        "median": 55.016845703125,
+        "max": 60.953125
+      },
+      "invalid_points": 0,
+      "valid_windows": 10
+    },
+    {
+      "name": "replay_5.json",
+      "relative_path": "dog/mud dog/replay_5.json",
+      "label": "dog",
+      "frame_count": 100,
+      "empty_frames": 2,
+      "point_count_distribution": {
+        "min": 0,
+        "max": 91,
+        "mean": 23.27,
+        "median": 15.0,
+        "p10": 4.9,
+        "p90": 50.0
+      },
+      "frame_discontinuities_after_index_1based": [
+        77
+      ],
+      "timestamp_interval_ms": {
+        "min": 30.197021484375,
+        "median": 54.779052734375,
+        "max": 107.271728515625
+      },
+      "invalid_points": 0,
+      "valid_windows": 9
+    },
+    {
+      "name": "replay_6.json",
+      "relative_path": "dog/mud dog/replay_6.json",
+      "label": "dog",
+      "frame_count": 100,
+      "empty_frames": 4,
+      "point_count_distribution": {
+        "min": 0,
+        "max": 83,
+        "mean": 20.31,
+        "median": 10.5,
+        "p10": 2.0,
+        "p90": 54.300000000000026
+      },
+      "frame_discontinuities_after_index_1based": [
+        71
+      ],
+      "timestamp_interval_ms": {
+        "min": 27.742431640625,
+        "median": 54.97412109375,
+        "max": 105.211669921875
+      },
+      "invalid_points": 0,
+      "valid_windows": 9
+    },
+    {
+      "name": "replay_7.json",
+      "relative_path": "dog/mud dog/replay_7.json",
+      "label": "dog",
+      "frame_count": 100,
+      "empty_frames": 5,
+      "point_count_distribution": {
+        "min": 0,
+        "max": 70,
+        "mean": 15.83,
+        "median": 8.0,
+        "p10": 3.0,
+        "p90": 41.300000000000026
+      },
+      "frame_discontinuities_after_index_1based": [],
+      "timestamp_interval_ms": {
+        "min": 15.599853515625,
+        "median": 55.08154296875,
+        "max": 61.76953125
+      },
+      "invalid_points": 0,
+      "valid_windows": 10
+    }
+  ],
+  "audit_notes": {
+    "total_frames": 1100,
+    "total_empty_frames": 11,
+    "invalid_points": 0,
+    "point_cloud_fields": 7,
+    "feature_columns_used": "XYZ only; remaining four fields not verified and excluded",
+    "window_frames": 10,
+    "window_policy": "non-overlapping; skip frame discontinuity or adjacent timestamp interval >100 ms"
+  }
+}

@@ -1,0 +1,34 @@
+source_recording,window_index,frame_start_index_0based,frame_end_index_0based,true_label,predicted_label,score_dog,score_human,correct
+dog/mud dog/replay_1.json,6,70,79,dog,dog,0.9833333333333333,0.016666666666666666,True
+dog/mud dog/replay_1.json,7,80,89,dog,dog,0.9833333333333333,0.016666666666666666,True
+dog/mud dog/replay_1.json,8,90,99,dog,dog,0.9333333333333333,0.06666666666666667,True
+dog/mud dog/replay_2.json,5,70,79,dog,dog,0.9433333333333334,0.056666666666666664,True
+dog/mud dog/replay_2.json,6,80,89,dog,dog,0.9866666666666667,0.013333333333333334,True
+dog/mud dog/replay_2.json,7,90,99,dog,dog,0.9266666666666666,0.07333333333333333,True
+dog/mud dog/replay_3.json,7,70,79,dog,dog,0.94,0.06,True
+dog/mud dog/replay_3.json,8,80,89,dog,dog,0.9833333333333333,0.016666666666666666,True
+dog/mud dog/replay_3.json,9,90,99,dog,dog,0.9766666666666667,0.023333333333333334,True
+dog/mud dog/replay_4.json,7,70,79,dog,dog,0.97,0.03,True
+dog/mud dog/replay_4.json,8,80,89,dog,dog,0.9866666666666667,0.013333333333333334,True
+dog/mud dog/replay_4.json,9,90,99,dog,dog,0.98,0.02,True
+dog/mud dog/replay_5.json,6,60,69,dog,dog,0.8533333333333334,0.14666666666666667,True
+dog/mud dog/replay_5.json,7,80,89,dog,dog,0.9066666666666666,0.09333333333333334,True
+dog/mud dog/replay_5.json,8,90,99,dog,dog,0.93,0.07,True
+dog/mud dog/replay_6.json,6,60,69,dog,dog,0.95,0.05,True
+dog/mud dog/replay_6.json,7,80,89,dog,dog,0.7133333333333334,0.2866666666666667,True
+dog/mud dog/replay_6.json,8,90,99,dog,dog,0.98,0.02,True
+dog/mud dog/replay_7.json,7,70,79,dog,dog,0.94,0.06,True
+dog/mud dog/replay_7.json,8,80,89,dog,dog,0.9833333333333333,0.016666666666666666,True
+dog/mud dog/replay_7.json,9,90,99,dog,dog,0.8133333333333334,0.18666666666666668,True
+human/replay_64.json,7,70,79,human,human,0.09333333333333334,0.9066666666666666,True
+human/replay_64.json,8,80,89,human,human,0.11666666666666667,0.8833333333333333,True
+human/replay_64.json,9,90,99,human,human,0.04,0.96,True
+human/replay_65.json,7,70,79,human,human,0.49333333333333335,0.5066666666666667,True
+human/replay_65.json,8,80,89,human,human,0.11,0.89,True
+human/replay_65.json,9,90,99,human,human,0.07666666666666666,0.9233333333333333,True
+human/replay_66.json,7,70,79,human,human,0.07333333333333333,0.9266666666666666,True
+human/replay_66.json,8,80,89,human,human,0.043333333333333335,0.9566666666666667,True
+human/replay_66.json,9,90,99,human,human,0.01,0.99,True
+human/replay_67.json,7,70,79,human,human,0.21333333333333335,0.7866666666666666,True
+human/replay_67.json,8,80,89,human,human,0.39,0.61,True
+human/replay_67.json,9,90,99,human,human,0.25333333333333335,0.7466666666666667,True
